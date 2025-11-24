@@ -31,25 +31,25 @@ public class MainTest {
 
     @Test
     void testPasswordTooShort() {
-        starterTestPasswordValidator();
+        // starterTestPasswordValidator();
         assertFalse(Main.checkForPassword("Ab1", 6));
     }
 
     @Test
     void testPasswordMissingUppercase() {
-        starterTestPasswordValidator();
+        // starterTestPasswordValidator();
         assertFalse(Main.checkForPassword("abc123", 6));
     }
 
     @Test
     void testPasswordMissingLowercase() {
-        starterTestPasswordValidator();
+        // starterTestPasswordValidator();
         assertFalse(Main.checkForPassword("ABC123", 6));
     }
 
     @Test
     void testPasswordMissingDigit() {
-        starterTestPasswordValidator();
+        // starterTestPasswordValidator();
         assertFalse(Main.checkForPassword("Abcdef", 6));
     }
 
